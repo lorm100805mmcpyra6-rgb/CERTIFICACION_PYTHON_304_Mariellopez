@@ -1,0 +1,3 @@
+nombre:ron 
+ grupo:304
+promedio:4
